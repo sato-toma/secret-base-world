@@ -1,0 +1,46 @@
+# Normalize text files and keep Unity's serialized assets consistent.
+* text=auto
+
+*.anim text eol=lf
+*.asmdef text eol=lf
+*.asmref text eol=lf
+*.asset text eol=lf
+*.controller text eol=lf
+*.cs text eol=lf
+*.cginc text eol=lf
+*.compute text eol=lf
+*.hlsl text eol=lf
+*.mat text eol=lf
+*.meta text eol=lf
+*.overrideController text eol=lf
+*.prefab text eol=lf
+*.shader text eol=lf
+*.unity text eol=lf
+*.uss text eol=lf
+*.uxml text eol=lf
+
+# Blender projects and common binary model/texture/media assets.
+*.blend binary
+*.blend1 binary
+*.blend2 binary
+*.fbx binary
+*.glb binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.tga binary
+*.psd binary
+*.tif binary
+*.tiff binary
+*.exr binary
+*.hdr binary
+*.wav binary
+*.mp3 binary
+*.ogg binary
+*.mp4 binary
+*.mov binary
+
+# Text-based interchange formats.
+*.gltf text eol=lf
+*.mtl text eol=lf
+*.obj text eol=lf
